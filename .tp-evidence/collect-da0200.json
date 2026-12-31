@@ -1,0 +1,11 @@
+{
+  "team_tag": "da0200",
+  "team_seed_prefix": "da020091955b3108",
+  "team_port": 8710,
+  "collected_at_utc": "2026-12-31T15:01:58Z",
+  "deadline_paris": "2027-01-03 23:59:59",
+  "git_head": "d044b2dde067e7d9382493067646b1384e838ef8",
+  "issue_count": 1,
+  "check_summary": {"modules":{"M01":true,"M02":false,"M03":false,"M04":false,"M05":false,"M06":false,"M07":false,"M08":false,"M09":false},"passed":1,"checked":9,"score":1.5,"max":30.0},
+  "fingerprint_sha256": "63fc5eceddd48c83e6782898e4ec71a340e422c41f74257a487f10c1f9922fb6"
+}
