@@ -17,6 +17,7 @@
 | ID | Titre | Module | Type | Severite | Statut |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | ISSUE-001 | [Commandes de base, Arborescence Commandes de base, Arborescence Titre court et precis Liens symboliques de l'incident ou du sous-probleme Liens symboliques](issues/001-commandes-de-base-arborescence-liens-symboliques.md) | `M01-fs-links` | `incident` | `high` | `open` |
+| ISSUE-002 | [Gestion des Processus (fuites, CPU, zombies)](issues/002-gestion-des-processus-fuites-cpu-zombies.md) | `M03-processes` | `performance` | `high` | `open` |
 <!-- <<< issues-index <<< -->
 
 ## Bilan reflexif de l'equipe
