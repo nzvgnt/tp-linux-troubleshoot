@@ -2,10 +2,10 @@
   "team_tag": "da0200",
   "team_seed_prefix": "da020091955b3108",
   "team_port": 8710,
-  "collected_at_utc": "2027-01-01T16:58:22Z",
+  "collected_at_utc": "2027-01-01T17:15:28Z",
   "deadline_paris": "2027-01-03 23:59:59",
-  "git_head": "d56912a5421e710585fb6f4ad9a82e35c30382bc",
-  "issue_count": 7,
-  "check_summary": {"modules":{"M01":true,"M02":true,"M03":true,"M04":true,"M05":true,"M06":true,"M07":true,"M08":false,"M09":false},"passed":7,"checked":9,"score":21.0,"max":30.0},
-  "fingerprint_sha256": "9c6d63325579fa2107b51a116b61f685a84d7c4d56604819fa2249eedde8d6f4"
+  "git_head": "38269601c50a2618c80254ea50dfb2e0180c513c",
+  "issue_count": 8,
+  "check_summary": {"modules":{"M01":true,"M02":true,"M03":true,"M04":true,"M05":true,"M06":true,"M07":true,"M08":true,"M09":false},"passed":8,"checked":9,"score":25.5,"max":30.0},
+  "fingerprint_sha256": "c2f32d43d9d9f135d448b6eddcbb6e6cfb77aa2b8a96a65665d33a2213a1973d"
 }

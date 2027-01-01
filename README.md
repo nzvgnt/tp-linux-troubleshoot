@@ -23,6 +23,7 @@
 | ISSUE-005 | [Analyse de Logs (journalctl, /var/log) Analyse de Logs (journalctl, /var/log) Titre court et precis Logrotate de l'incident ou du sous-probleme Logrotate](issues/005-analyse-de-logs-journalctl-var-log-logrotate.md) | `M06-logs-rotate` | `incident` | `high` | `open` |
 | ISSUE-006 | [Scripting Bash defensif Scripting Bash defensif Titre court et precis Automatisation Cron de l'incident ou du sous-probleme Automatisation Cron](issues/006-scripting-bash-defensif-automatisation-cron.md) | `M07-bash-cron` | `automation` | `high` | `open` |
 | ISSUE-007 | [Utilisateurs, Permissions avancees Utilisateurs, Permissions avancees Titre court et precis /etc/pam.d/ de l'incident ou du sous-probleme /etc/pam.d/](issues/007-utilisateurs-permissions-avancees-etc-pam-d.md) | `M04-users-pam` | `security-pam` | `high` | `open` |
+| ISSUE-008 | [Systemd severe : Unite critique defaillante](issues/008-systemd-severe-unite-critique-defaillante.md) | `M08-systemd` | `incident` | `high` | `open` |
 <!-- <<< issues-index <<< -->
 
 ## Bilan reflexif de l'equipe
