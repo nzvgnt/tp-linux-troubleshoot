@@ -20,6 +20,7 @@
 | ISSUE-002 | [Gestion des Processus (fuites, CPU, zombies)](issues/002-gestion-des-processus-fuites-cpu-zombies.md) | `M03-processes` | `performance` | `high` | `open` |
 | ISSUE-003 | [Ligne de commande avancee, Pipes, Variables Ligne de commande avancee, Pipes, Variables Titre court et precis Nested Commands de l'incident ou du sous-probleme Nested Commands](issues/003-ligne-de-commande-avancee-pipes-variables-nested.md) | `M02-pipes-vars` | `automation` | `high` | `open` |
 | ISSUE-004 | [Construction : Service Web Nginx Construction : Service Web Nginx Titre court et precis VirtualHost de l'incident ou du sous-probleme VirtualHost](issues/004-construction-service-web-nginx-virtualhost.md) | `M05-web-nginx` | `build-deployment` | `high` | `open` |
+| ISSUE-005 | [Analyse de Logs (journalctl, /var/log) Analyse de Logs (journalctl, /var/log) Titre court et precis Logrotate de l'incident ou du sous-probleme Logrotate](issues/005-analyse-de-logs-journalctl-var-log-logrotate.md) | `M06-logs-rotate` | `incident` | `high` | `open` |
 <!-- <<< issues-index <<< -->
 
 ## Bilan reflexif de l'equipe
